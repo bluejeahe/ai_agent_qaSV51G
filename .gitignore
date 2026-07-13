@@ -1,0 +1,50 @@
+# Local environment configuration variants
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Runtime output
+logs/
+*.log
+*.pid
+
+# Generated test/performance reports
+quality/reports/
+performance/k6_summary.json
+performance/performance_judgment.md
+
+# Local AI-agent/editor configuration
+.agents/
+.codex/
+.vscode/
+.idea/
+
+# OS metadata and temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.swp
+*~

@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: "ai_agent_monitoring"
+    metrics_path: "/prometheus"
+    static_configs:
+      - targets:
+          # Streamlit and Prometheus must observe the same FastAPI process.
+          # This points back to the host-published port used by Streamlit.
+          - "host.docker.internal:8000"

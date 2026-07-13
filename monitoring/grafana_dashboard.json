@@ -1,0 +1,10 @@
+{
+  "title": "AI Agent Quality Monitoring",
+  "panels": [
+    {"title": "Total Requests", "type": "stat", "targets": [{"expr": "ai_agent_requests_total"}]},
+    {"title": "Failed Requests", "type": "stat", "targets": [{"expr": "ai_agent_failed_total"}]},
+    {"title": "Average Latency", "type": "timeseries", "targets": [{"expr": "ai_agent_avg_latency_ms"}]}
+  ],
+  "schemaVersion": 39,
+  "version": 1
+}
